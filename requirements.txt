@@ -1,0 +1,20 @@
+# Core federated learning + simulation
+flwr[simulation]==1.15.2
+ray[default]==2.48.0
+
+# Deep learning + graph learning
+torch
+torch-geometric
+
+# Data handling and metrics
+numpy
+pandas
+scikit-learn==1.5.2
+
+# Notebook support (useful if running the .ipynb locally)
+notebook
+jupyterlab
+ipykernel
+
+# Optional plotting / inspection helpers
+matplotlib

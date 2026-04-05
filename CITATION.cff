@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the software and the associated paper."
+title: "Federated GCN-GRU Detection of Passive Attacks in Smart-Grid Communications"
+type: software
+authors:
+  - family-names: "Al Agha"
+    given-names: "Bochra"
+    email: "baa76@mail.aub.edu"
+    affiliation: "Department of Electrical and Computer Engineering, American University of Beirut"
+  - family-names: "Tajeddine"
+    given-names: "Razane"
+    email: "razane.tajeddine@aub.edu.lb"
+    affiliation: "Department of Electrical and Computer Engineering, American University of Beirut"
+abstract: >-
+  Code repository for federated spatiotemporal graph learning for passive
+  eavesdropping detection on smart-grid wireless links using a GCN+BiGRU model
+  trained with FedProx.
+keywords:
+  - federated learning
+  - graph neural networks
+  - bidirectional GRU
+  - smart grids
+  - passive eavesdropping detection
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Al Agha"
+      given-names: "Bochra"
+    - family-names: "Tajeddine"
+      given-names: "Razane"
+  title: "Federated Spatiotemporal Graph Learning for Passive Eavesdropping Detection on Smart Grids"
+  year: 2026
+  journal: "arXiv"
+  identifiers:
+    - type: url
+      value: "https://arxiv.org/abs/2603.09590"

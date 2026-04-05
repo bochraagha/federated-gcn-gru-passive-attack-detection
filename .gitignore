@@ -1,0 +1,105 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+downloads/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyre/
+.hypothesis/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IPython
+profile_default/
+ipython_config.py
+
+# PyTorch / training artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Experiment outputs
+outputs/
+results/
+runs/
+logs/
+wandb/
+mlruns/
+
+# Local data and large artifacts
+data/
+artifacts/
+checkpoints/
+*.npz
+*.npy
+*.pkl
+*.joblib
+*.csv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+
+# But keep small example metadata files if you add them manually
+#!data/README.md
+#!data/sample/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ray / Flower temp files
+/ray_results/
+
+# Colab / notebook leftovers
+/content/
